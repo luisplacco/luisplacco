@@ -1,0 +1,40 @@
+# Gera a animação da cobrinha comendo o gráfico de contribuições
+# e publica os SVGs na branch "output", que o README usa.
+# Enquanto o GitHub Actions da conta estiver travado, a cobrinha é gerada
+# à mão com .github/gerar_cobrinha.py e enviada para a branch "output".
+name: Cobrinha das contribuicoes
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # todo dia, 00h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar os SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar na branch output
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Atualiza a cobrinha"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
