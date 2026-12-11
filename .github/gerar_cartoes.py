@@ -38,16 +38,16 @@ ICONE = ("M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-
 
 os.makedirs(SAIDA, exist_ok=True)
 for repo, titulo, descricao, linguagem, cor in PROJETOS:
-    linhas = textwrap.wrap(descricao, width=58)[:4]
+    linhas = textwrap.wrap(descricao, width=52)[:4]
     p = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-label="%s">'
          % (L, A, L, A, escape(titulo + ": " + descricao)),
          '<rect x="0.5" y="0.5" width="%d" height="%d" rx="8" fill="%s" stroke="%s"/>' % (L - 1, A - 1, FUNDO, BORDA),
          '<g transform="translate(20,22)" fill="%s"><path d="%s"/></g>' % (VERDE, ICONE),
-         '<text x="44" y="35" font-family="%s" font-size="16" font-weight="600" fill="%s">%s</text>'
+         '<text x="44" y="35" font-family="%s" font-size="17" font-weight="600" fill="%s">%s</text>'
          % (FONTE, VERDE, escape(titulo))]
     for i, linha in enumerate(linhas):
-        p.append('<text x="20" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>'
-                 % (62 + i * 18, FONTE, TEXTO, escape(linha)))
+        p.append('<text x="20" y="%d" font-family="%s" font-size="13.5" fill="%s">%s</text>'
+                 % (63 + i * 19, FONTE, TEXTO, escape(linha)))
     p.append('<circle cx="26" cy="%d" r="5.5" fill="%s"/>' % (A - 20, cor))
     p.append('<text x="38" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
              % (A - 16, FONTE, SUAVE, escape(linguagem)))

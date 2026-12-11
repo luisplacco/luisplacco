@@ -64,8 +64,8 @@ def svg(paleta):
     p.append("</svg>")
     return "\n".join(p)
 
-claro = ("#ebedf0", ["#9be9a8", "#40c463", "#30a14e", "#216e39"], "#7c3aed", None)
-escuro = ("#161b22", ["#0e4429", "#006d32", "#26a641", "#39d353"], "#a78bfa", None)
+claro = ("#ebedf0", ["#9be9a8", "#40c463", "#30a14e", "#216e39"], "#14532d", None)
+escuro = ("#161b22", ["#0e4429", "#006d32", "#26a641", "#39d353"], "#bbf7d0", None)
 os.makedirs(saida, exist_ok=True)
 open(os.path.join(saida, "github-snake.svg"), "w", encoding="utf-8").write(svg(claro))
 open(os.path.join(saida, "github-snake-dark.svg"), "w", encoding="utf-8").write(svg(escuro))
