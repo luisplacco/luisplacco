@@ -1,55 +1,41 @@
-<div align="center">
+<a href="https://luisplacco.github.io/atlas-de-mates/"><img src="./assets/capa.svg" width="100%" alt="Luis Placco · Automação e algoritmos. Brancas jogam com rei em h5 e peão em f7 contra o rei preto em h7." /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:14532d,100:22c55e&height=170&section=header&text=Luis%20Placco&fontColor=ecfdf5&fontSize=46&fontAlignY=36" width="100%" alt="Luis Placco" />
+Sou de Bauru, SP. Trabalho com **automação de processos e análise de dados em Python**. Quando um algoritmo me intriga, gosto de ler o artigo original, implementar a ideia e descobrir em que casos ela falha.
 
-<a href="https://luisplacco.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=Automa%C3%A7%C3%A3o+de+processos+com+Python;Criptografia+p%C3%B3s-qu%C3%A2ntica+do+zero%2C+por+estudo;React+Native+%C2%B7+Node.js+%C2%B7+TypeScript;De+Bauru%2FSP" alt="Automação de processos com Python, estudos de criptografia e algoritmos, React Native, Node.js e TypeScript" />
-</a>
+[Portfólio](https://luisplacco.github.io/) · [E-mail](mailto:lfelipe0507@gmail.com) · [Todos os repositórios](https://github.com/luisplacco?tab=repositories)
 
-<p>
-  <a href="https://luisplacco.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-luisplacco.github.io-238636?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
-  <a href="mailto:lfelipe0507@gmail.com"><img src="https://img.shields.io/badge/E--mail-fale%20comigo-14532d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <img src="https://img.shields.io/badge/Bauru-SP%20%C2%B7%20Brasil-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3fb950" alt="Bauru, SP" />
-</p>
+## Atlas de mates
 
-</div>
+**Que peça você escolheria para o peão em f8?** Na posição da capa, só uma das quatro promoções vence.
 
-## Sobre mim
+[**Jogar no navegador**](https://luisplacco.github.io/atlas-de-mates/) · [Baixar para jogar offline](https://github.com/luisplacco/atlas-de-mates/releases/latest/download/atlas.html) · [Ver o código](https://github.com/luisplacco/atlas-de-mates)
 
-- 🤖 No dia a dia trabalho com **automação de processos (RPA)** e análise de dados em **Python**.
-- 🔐 Estudo algoritmo lendo o artigo e o código original e refazendo do zero: a **criptografia pós-quântica** do TLS e a **ordenação** do Python.
-- 📱 Meu TCC foi o **SnackTec**, um app de pedidos para cantinas escolares em React Native, com API em Node.js.
-- 🌱 Aprendendo agora: **TypeScript**, **Next.js** e **Kotlin**.
+<details>
+<summary>Ver a solução e entender o empate</summary>
 
-## Com o que eu programo
+Escolha a **torre**. O rei preto escapa por g7, mas as brancas conseguem dar mate em seis lances, contando a promoção.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,kotlin,react,nextjs,nodejs,express,sqlite,selenium,git&theme=dark&perline=11" alt="Python, JavaScript, TypeScript, Kotlin, React, Next.js, Node.js, Express, SQLite, Selenium, Git" />
-</div>
+A dama também controla g7. Sem uma casa livre e sem estar em xeque, o rei preto fica afogado. A partida termina empatada.
 
-## Projetos em destaque
+</details>
 
-<div align="center">
-  <a href="https://github.com/luisplacco/ml-kem-do-zero"><img src="./assets/ml-kem-do-zero.svg" width="49%" alt="ml-kem-do-zero: criptografia pós-quântica (ML-KEM, FIPS 203) do zero em Python puro" /></a>
-  <a href="https://github.com/luisplacco/ordenacao-adaptativa"><img src="./assets/ordenacao-adaptativa.svg" width="49%" alt="ordenacao-adaptativa: como o Python ordena listas, do Timsort ao Powersort" /></a>
-  <a href="https://github.com/luisplacco/snacktec"><img src="./assets/snacktec.svg" width="49%" alt="SnackTec: app de pedidos para cantinas escolares em React Native" /></a>
-  <a href="https://github.com/luisplacco/snacktec-api"><img src="./assets/snacktec-api.svg" width="49%" alt="SnackTec API: API REST em Node.js, Express e SQLite" /></a>
-  <a href="https://github.com/luisplacco/setupdpc"><img src="./assets/setupdpc.svg" width="49%" alt="AndroidProvisioningLab: provisionamento corporativo de Android por NFC" /></a>
-  <a href="https://github.com/luisplacco/relatorio-movimentacao"><img src="./assets/relatorio-movimentacao.svg" width="49%" alt="Relatório de Movimentação: app desktop em Python que cruza movimentação e estoque por IMEI" /></a>
-</div>
+Para encontrar outras posições como essa, parti dos xeques-mates e percorri os lances de trás para frente. O [estudo em JavaScript](https://github.com/luisplacco/atlas-de-mates/blob/main/docs/experimentos.md) cobre **44.188.420 posições** em seis finais. No tabuleiro, dá para treinar em 12 desafios contra a melhor defesa.
 
-## Ritmo
+## Algoritmos do zero
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=luisplacco&locale=pt_BR&background=0d1117&border=238636&stroke=238636&ring=3fb950&fire=3fb950&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=3fb950&sideLabels=8b949e&dates=8b949e" alt="Total de contribuições e sequência de dias seguidos" />
-</div>
+| Estudo em Python | O que dá para testar |
+| --- | --- |
+| [HyperLogLog](https://github.com/luisplacco/hyperloglog-do-zero) | Quanto erro aparece ao contar valores distintos usando só 4 KiB de registros? Compare dois estimadores nos mesmos dados. |
+| [Ordenação adaptativa](https://github.com/luisplacco/ordenacao-adaptativa) | Como o Python aproveita trechos já ordenados? Compare o Timsort com o Powersort e confira a ordem das comparações do `list.sort()`. |
+| [ML-KEM](https://github.com/luisplacco/ml-kem-do-zero) | Como duas partes chegam à mesma chave? Acompanhe a implementação didática de criptografia pós-quântica e os resultados de 501 casos de teste do NIST. |
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisplacco/luisplacco/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisplacco/luisplacco/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/luisplacco/luisplacco/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições" />
-  </picture>
-</div>
+## Aplicativos e automação
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:14532d,100:22c55e&height=90&section=footer" width="100%" alt="" />
+- **[SnackTec](https://github.com/luisplacco/snacktec)** foi meu TCC. É um app de pedidos para cantinas escolares, com React Native, Expo e uma [API em Node.js e SQLite](https://github.com/luisplacco/snacktec-api).
+- **[Relatório de movimentação](https://github.com/luisplacco/relatorio-movimentacao)** cruza o estoque com as entradas e saídas de aparelhos pelo identificador de cada dispositivo.
+- **[Android Provisioning Lab](https://github.com/luisplacco/setupdpc)** explora como configurar aparelhos Android por aproximação com etiquetas NFC.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisplacco/luisplacco/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/luisplacco/luisplacco/output/github-snake.svg" width="100%" alt="Cobrinha percorrendo meu histórico de contribuições no GitHub" />
+</picture>
