@@ -30,6 +30,8 @@
 ## Projetos em destaque
 
 <div align="center">
+  <a href="https://github.com/luisplacco/laboratorio-de-bell"><img src="./assets/laboratorio-de-bell.svg" width="49%" alt="Laboratório de Bell — simulador interativo do teste CHSH" /></a>
+  <a href="https://github.com/luisplacco/hyperloglog-do-zero"><img src="./assets/hyperloglog-do-zero.svg" width="49%" alt="HyperLogLog do zero — contador de valores distintos em Python" /></a>
   <a href="https://github.com/luisplacco/ml-kem-do-zero"><img src="./assets/ml-kem-do-zero.svg" width="49%" alt="ml-kem-do-zero: criptografia pós-quântica (ML-KEM, FIPS 203) do zero em Python puro" /></a>
   <a href="https://github.com/luisplacco/ordenacao-adaptativa"><img src="./assets/ordenacao-adaptativa.svg" width="49%" alt="ordenacao-adaptativa: como o Python ordena listas, do Timsort ao Powersort" /></a>
   <a href="https://github.com/luisplacco/snacktec"><img src="./assets/snacktec.svg" width="49%" alt="SnackTec: app de pedidos para cantinas escolares em React Native" /></a>
@@ -38,7 +40,7 @@
   <a href="https://github.com/luisplacco/relatorio-movimentacao"><img src="./assets/relatorio-movimentacao.svg" width="49%" alt="Relatório de Movimentação: app desktop em Python que cruza movimentação e estoque por IMEI" /></a>
 </div>
 
-Também dá para [simular o teste de Bell no navegador](https://luisplacco.github.io/laboratorio-de-bell/) ou [experimentar o HyperLogLog no terminal](https://github.com/luisplacco/hyperloglog-do-zero).
+[Abrir o Laboratório de Bell no navegador](https://luisplacco.github.io/laboratorio-de-bell/)
 
 ## Ritmo
 

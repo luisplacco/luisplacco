@@ -10,6 +10,12 @@ FUNDO, BORDA, VERDE, TEXTO, SUAVE = "#0d1117", "#238636", "#3fb950", "#c9d1d9", 
 FONTE = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 PROJETOS = [
+    ("laboratorio-de-bell", "Laboratório de Bell",
+     "Simule o teste CHSH no navegador. Mude os ângulos e veja o efeito do ruído e das perdas de detecção.",
+     "JavaScript", "#f1e05a"),
+    ("hyperloglog-do-zero", "HyperLogLog do zero",
+     "Conte valores distintos com 4 KiB de registros. Compare o erro de dois estimadores em Python puro.",
+     "Python", "#3572A5"),
     ("ml-kem-do-zero", "ml-kem-do-zero",
      "Criptografia pós-quântica (ML-KEM, FIPS 203) do zero em Python puro, conferida com 501 vetores do NIST e um handshake TLS real.",
      "Python", "#3572A5"),
